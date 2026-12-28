@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070e18">
+<meta name="description" content="Three first-person sword duels above District 07. Play Kinetic Shard in your browser with a keyboard, mouse or touch controls.">
+<title>Kinetic Shard • Night Shift</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="font" href="Anton-Regular.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="game.js"></script>
+</head>
+<body>
+<canvas id="world" aria-label="First-person rooftop arena"></canvas>
+<canvas id="hud" hidden></canvas>
+<div id="touch" hidden>
+<div id="pad" title="Drag to move"><span></span></div>
+<button type="button" data-bind="KeyQ">Draw</button><button type="button" data-bind="Space">Dash</button>
+<button type="button" data-bind="KeyK">Guard</button><button type="button" data-bind="KeyJ">Slash</button>
+</div>
+<section id="menu">
+<header>
+<div class="brand"><img src="mark.svg" width="38" height="38" alt=""> DISTRICT <b>07</b></div>
+<div class="options">
+<button type="button" id="mute" aria-label="Toggle sound" title="Sound (M)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Z"/><path id="waves" d="M15 8q4 4 0 8M18 5q7 7 0 14"/></svg></button>
+<button type="button" id="full" aria-label="Toggle fullscreen" title="Fullscreen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</div>
+</header>
+<main>
+<div id="kicker">NIGHT SHIFT</div>
+<h1 id="title">KINETIC<span>SHARD</span></h1>
+<div id="summary" hidden></div>
+<div id="actions">
+<button type="button" id="play" disabled><i></i><span>Loading arena</span><kbd>Enter</kbd></button>
+<button type="button" id="practice" disabled>Parry drill</button><button type="button" id="help">Controls</button>
+</div>
+<div id="error" role="alert"></div>
+</main>
+<div id="enemy"><div id="index">01 / 03</div><strong>Ronin Enforcer</strong><div id="pips"><i></i><i></i><i></i></div></div>
+<footer><span>ROOFTOP DOJO</span><a href="https://github.com/rosereaver92/kinetic-shard" target="_blank" rel="noopener">GitHub ↗</a></footer>
+</section>
+<button type="button" id="pause" hidden aria-label="Pause">Ⅱ</button>
+<dialog>
+<div class="top"><h2>Controls</h2><button type="button" id="close" aria-label="Close controls">×</button></div>
+<p>Watch the ring close. Tap guard when it turns cyan, then counter at close range. Angle assist matches the incoming direction. Turn it off to choose your own.</p>
+<dl>
+<dt>Move</dt><dd>W A S D</dd>
+<dt>Slash</dt><dd>Left click / J</dd>
+<dt>Parry · hold to heat</dt><dd>Right click / K</dd>
+<dt>Charged draw</dt><dd>Hold Q for 550 ms</dd>
+<dt>Dash</dt><dd>Space + direction</dd>
+<dt>Stance clockwise from north</dt><dd>1 – 8 / flick / scroll</dd>
+<dt>Angle assist</dt><dd>T</dd>
+<dt>Target lock · free look</dt><dd>L</dd>
+<dt>Pause · return to menu</dt><dd>Esc / P</dd>
+</dl>
+<p>Change angles against the Ronin. Break armor with a hot blade or a charged draw. Dash in the indicated direction through the Juggernaut’s cleaver, then strike.</p>
+<p class="mobileTips">On touchscreens use the left pad to move and the right buttons to fight. Rotate to landscape for a wider view.</p>
+<button type="button" id="assist">Angle assist · on</button>
+<small>Rapid motion and flashing effects</small>
+</dialog>
+<noscript>Enable JavaScript to play.</noscript>
+</body>
+</html>

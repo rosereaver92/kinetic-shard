@@ -9,5 +9,8 @@
 *.py text eol=lf
 *.png binary
 *.lib binary
+*.ttf binary
+*.wasm binary
+web/** -text
 *.csv -text
 third_party/** -text

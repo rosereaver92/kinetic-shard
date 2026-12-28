@@ -2,13 +2,19 @@
 
 **Three sword duels on a rain-soaked rooftop. First person, all the way through.**
 
+### [▶ Play in your browser](https://rosereaver92.github.io/kinetic-shard/)
+
+Choose **Start duel** or **Parry drill**. No installation is required. Use a modern browser with WebGL 2 and WebAssembly. The [browser edition](browser/README.md) runs the original C++ combat, animation and scene code with WebGL graphics and touch controls. For hardware ray tracing and AMD FSR use the Windows edition below.
+
+Move with **WASD**, slash with **J** or left click and guard with **K** or right click. Tap guard as the ring turns cyan. Hold **Q** for a charged draw, then release. **Space** dashes, **P** pauses and **T** toggles angle assist. On a touchscreen, turn your device sideways for a wider view.
+
 [**Download for Windows x64**](https://github.com/rosereaver92/kinetic-shard/releases/download/v0.1.0/KineticShard-Windows-x64.zip) · [26-second gameplay video](https://github.com/rosereaver92/kinetic-shard/releases/download/v0.1.0/KineticShard-Gameplay.mp4) · [Release notes and checksums](https://github.com/rosereaver92/kinetic-shard/releases/tag/v0.1.0)
 
 ![A first-person katana parry sends sparks across the neon rooftop](media/parry.png)
 
 Read your opponent's stance, choose one of eight directions and tap guard in the last 120 ms. Hold guard to heat the edge of your blade, dash through a cleaver swing, or sheath the katana and release a charged draw. Every hit comes from a sword.
 
-## Start playing
+## Play on Windows
 
 1. Download **KineticShard-Windows-x64.zip** from the release and extract the whole folder into a writable location.
 2. Run **PLAY.cmd**. Press **Enter** for the first duel, **F3** for the parry drill, or **F1** for the controls. The drill shows how many milliseconds early or late you pressed guard.
@@ -25,7 +31,7 @@ The Windows download includes the game, AMD runtime, compiled shaders and an off
 | ![Ronin telegraphing an east strike](media/ronin.png) | ![The Mantis diving from the wall](media/mantis.png) | ![The Juggernaut raising its cleaver](media/heavy.png) |
 | Change your angle to beat the mirror. Repeating the same string invites a counter. | Follow the wall run, parry the dive and charge a draw during the opening. | Dash with the arrow to expose the last plate. Cut through the armor while the opening lasts. |
 
-## Controls
+## Windows controls
 
 | Action | Input |
 |---|---|
