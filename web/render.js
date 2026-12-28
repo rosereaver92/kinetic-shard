@@ -242,6 +242,7 @@ function atlas() {
 }
 
 export function renderer(canvas, w) {
+  const coarse = matchMedia("(pointer: coarse)");
   const g = canvas.getContext("webgl2", {
     alpha: false,
     antialias: false,
@@ -357,7 +358,7 @@ export function renderer(canvas, w) {
     g.uniform1i(loc, idx);
   }
   function draw(title, t, s, quality) {
-    const factor = Math.min(devicePixelRatio, Math.sqrt((quality * 1.65e6) / (innerWidth * innerHeight)));
+    const factor = Math.min(devicePixelRatio, coarse.matches ? 1.5 : Infinity, Math.sqrt((quality * 1.65e6) / (innerWidth * innerHeight)));
     resize(Math.max(2, Math.round(innerWidth * factor)), Math.max(2, Math.round(innerHeight * factor)));
     const aspect = canvas.width / canvas.height;
     const fp = w.frame(+title, t, aspect),
