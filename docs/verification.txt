@@ -1,0 +1,132 @@
+14 DXIL modules compiled.
+agility.cpp
+animation.cpp
+atlas.cpp
+capture.cpp
+city.cpp
+combat.cpp
+composition.cpp
+device.cpp
+fidelity.cpp
+fighter.cpp
+game.cpp
+gpu.cpp
+hud.cpp
+main.cpp
+mesh.cpp
+render.cpp
+sound.cpp
+KINETIC SHARD build complete.
+combat_tests.cpp
+combat.cpp
+Generating Code...
+RONIN ENFORCER 4713 ms, HP 100 / enemy 0, armor left 0, parries 2, dodges 0
+MANTIS INTERCEPTOR 5429 ms, HP 100 / enemy 0, armor left 0, parries 4, dodges 0
+HEAVY JUGGERNAUT 10119 ms, HP 100 / enemy 0, armor left 0, parries 5, dodges 2
+30 Hz replay 688061465f94bb2a
+60 Hz replay 688061465f94bb2a
+90 Hz replay 688061465f94bb2a
+120 Hz replay 688061465f94bb2a
+144 Hz replay 688061465f94bb2a
+165 Hz replay 688061465f94bb2a
+240 Hz replay 688061465f94bb2a
+360 Hz replay 688061465f94bb2a
+363 checks; 0 failures
+game_tests.cpp
+game.cpp
+sound.cpp
+combat.cpp
+mesh.cpp
+city.cpp
+fighter.cpp
+animation.cpp
+First-person drill 128 parries, 131 trials, angle mask 255
+bench first-person poses 2670 rounds mask 7 final phase 3 effects 0
+film first-person poses 2940 rounds mask 7 final phase 3 effects 87
+87 input and camera checks; 0 failures
+replay.cpp
+game.cpp
+combat.cpp
+sound.cpp
+PASS: 24500 consecutive input samples replayed at 1 ms through both Win32 and Arena. Three duels, 5 parries, 2 dodges, 3 armor breaks, 3 charged draws, 0 damage taken.
+probe.cpp
+agility.cpp
+Generating Code...
+Adapter: AMD Radeon RX 9070 XT / 16191 MiB
+Hardware DXR 1.1 / SM 6.8
+Upscaling available: 4.1.2 (0xf5a5ca1e01001002)
+Upscaling available: 3.1.6 (0xf5a5ca1e00c01006)
+Upscaling available: 2.3.4 (0xf5a5ca1e00803004)
+Frame Generation available: 4.0.2 (0xf600000001000002)
+Frame Generation available: 3.1.6 (0xf600000000c01006)
+Swapchain available: 4.0.0 (0xf65cdd1201000000)
+Swapchain available: 3.1.7 (0xf65cdd1200c01007)
+Anti-Lag 2 init: 0x0
+4.1.3 upscaler: absent
+4.1.3 frame generation: absent
+audio_tests.cpp
+sound.cpp
+Generating Code...
+XAudio2 13 effect voices, muted master. Sample counts 73260 -> 163422
+layer_tests.cpp
+signals.cpp
+Rendering ronin for verify-rt...
+Hardware DXR 1.1 / SM 6.8
+Upscaling active: 4.1.2 (0xf5a5ca1e01001002)
+Rendered 48 base frames. D3D12 validation off.
+Rendering ronin for verify-probes...
+Hardware DXR 1.1 / SM 6.8
+Upscaling active: 4.1.2 (0xf5a5ca1e01001002)
+Rendered 48 base frames. D3D12 validation off.
+DXR A/B pixels=8294400 changed_by_gt_15_rgb=2564219 floor_region=398916 center_region=36807 mean_abs_channel_delta=5.67221
+Rendering draw for verify-draw...
+Hardware DXR 1.1 / SM 6.8
+Upscaling active: 4.1.2 (0xf5a5ca1e01001002)
+Rendered 60 base frames. D3D12 validation off.
+verify-draw mask 2560x1440 rain=5053 sword=26440 spark=9087 inconsistent_coverage=0
+depth 2560x1440 [0.77988,1] active=3686400
+motion 2560x1440 [-85.625,557] active=3568284 [-165.5,237.125] active=3568095
+refraction 2560x1440 [-0.0053978,0.00088501] active=19188 [-0.0075798,0.00856018] active=19550
+reflection 1280x720 [0,10.2578] active=457621 [0,8.40625] active=457621 [0,13.2656] active=457621 [0,1] active=438767
+indirect 1280x720 [0,1.14941] active=725089 [0,1.14941] active=725089 [0,1.14941] active=725089 [0,1] active=534082
+color 2560x1440 [0.00192738,18.4219] active=3686400 [0.00274658,10.375] active=3686400 [0.00587463,17.6406] active=3686400 [1,1] active=3686400
+upscaled 3840x2160 [0.000635147,18.7969] active=8294400 [0.00255585,13.5469] active=8294400 [0.00567627,21.9062] active=8294400 [0.000635147,18.7969] active=8294400
+PASS: temporal and ray-traced inputs checked
+Rendering parry for verify-clash...
+Hardware DXR 1.1 / SM 6.8
+Upscaling active: 4.1.2 (0xf5a5ca1e01001002)
+Rendered 36 base frames. D3D12 validation off.
+verify-clash mask 2560x1440 rain=8401 sword=0 spark=32653 inconsistent_coverage=0
+depth 2560x1440 [0.828243,1] active=3686400
+motion 2560x1440 [-95.75,2560] active=3581724 [-147,717] active=3581733
+refraction 2560x1440 [0,0] active=0 [0,0] active=0
+reflection 1280x720 [0,17.9375] active=495638 [0,8.35938] active=495638 [0,13.2422] active=495638 [0,1] active=414269
+indirect 1280x720 [0,1.14941] active=722866 [0,1.14941] active=722866 [0,1.14941] active=722866 [0,1] active=625884
+color 2560x1440 [0.00193787,29.7188] active=3686400 [0.00224686,10.4375] active=3686400 [0.00523376,17.75] active=3686400 [1,1] active=3686400
+upscaled 3840x2160 [0.00191879,30.1406] active=8294400 [0.00222015,13.7656] active=8294400 [0.00531006,23.5312] active=8294400 [0.00191879,30.1406] active=8294400
+PASS: temporal and ray-traced inputs checked
+Rendering flick for verify-turn...
+Hardware DXR 1.1 / SM 6.8
+Upscaling active: 4.1.2 (0xf5a5ca1e01001002)
+Frame Generation active: 4.0.2 (0xf600000001000002)
+Complete callback timestamp sets: 28 / 28
+Rendered 28 base frames. D3D12 validation off.
+verify-turn-13-real 3840x2160 pixels=8294400 covered=280468 reticle=8820 thermal=35032 peak=1 outside_changed=0 blend_errors_gt_1=0 nonopaque=0 lit_background=7374288
+verify-turn-13-gen 3840x2160 pixels=8294400 covered=280468 reticle=8820 thermal=35032 peak=1 outside_changed=0 blend_errors_gt_1=0 nonopaque=0 lit_background=7374213
+verify-turn-14-real 3840x2160 pixels=8294400 covered=280984 reticle=8820 thermal=35548 peak=1 outside_changed=0 blend_errors_gt_1=0 nonopaque=0 lit_background=7255030
+verify-turn-14-gen 3840x2160 pixels=8294400 covered=280984 reticle=8820 thermal=35548 peak=1 outside_changed=0 blend_errors_gt_1=0 nonopaque=0 lit_background=7255030
+verify-turn-15-real 3840x2160 pixels=8294400 covered=279840 reticle=8820 thermal=34404 peak=1 outside_changed=0 blend_errors_gt_1=0 nonopaque=0 lit_background=7256754
+verify-turn-15-gen 3840x2160 pixels=8294400 covered=279840 reticle=8820 thermal=34404 peak=1 outside_changed=0 blend_errors_gt_1=0 nonopaque=0 lit_background=7259111
+Retired reticle pixels=568, thermal pixels=1068, current real/generated HUD disagreements=0
+PASS: 6 complete pre-present composites and changing overlay.
+verify-turn mask 2560x1440 rain=6416 sword=0 spark=0 inconsistent_coverage=0
+depth 2560x1440 [0.86717,1] active=3686400
+motion 2560x1440 [-1.13477,1.14941] active=3413935 [-0.00304604,2.34766] active=3438907
+refraction 2560x1440 [0,0] active=0 [0,0] active=0
+reflection 1280x720 [0,14.0625] active=542319 [0,8.11719] active=542319 [0,11.3672] active=542319 [0,1] active=553832
+indirect 1280x720 [0,1.14941] active=641324 [0,1.14941] active=641324 [0,1.14941] active=641324 [1,1] active=921600
+color 2560x1440 [0.00208855,22.3125] active=3686400 [0.00249672,3.30664] active=3686400 [0.006073,4.05078] active=3686400 [1,1] active=3686400
+upscaled 3840x2160 [0.00209236,29.2344] active=8294400 [0.00346184,5.05078] active=8294400 [0.00640488,5.98828] active=8294400 [0.00209236,29.2344] active=8294400
+PASS: temporal and ray-traced inputs checked
+Render, temporal signals and FG layer checks passed.
+Verification passed.

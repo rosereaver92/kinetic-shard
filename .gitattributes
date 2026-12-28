@@ -1,0 +1,13 @@
+* text=auto
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.hlsl text eol=lf
+*.hlsli text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.png binary
+*.lib binary
+*.csv -text
+third_party/** -text

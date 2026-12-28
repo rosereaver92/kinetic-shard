@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; object-src 'none'; connect-src 'none'; base-uri 'none'">
+<title>Kinetic Shard / District 07</title>
+<link rel="stylesheet" href="docs/field.css">
+<script defer src="docs/runs.js"></script>
+<script defer src="docs/field.js"></script>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Field guide">
+<a class="mark" href="#duels"><svg viewBox="0 0 56 52" aria-hidden="true"><path fill="#ff543a" d="M0 49 21 0h12zM28 52l13-23h13z"/><path fill="#eefaff" d="M10 50 42 1l-9 27z"/></svg> District 07</a>
+<div class="links"><a href="#controls">Controls</a><a href="#graphics">Graphics</a><a href="#timing">Timing</a></div>
+<a class="source" href="https://github.com/rosereaver92/kinetic-shard">Project files ↗</a>
+</nav></header>
+<main class="wrap">
+<section class="hero" id="duels">
+<div class="intro">
+<p class="index">01 / First-person sword combat</p>
+<h1>Kinetic<br><span>Shard</span></h1>
+<p class="claim">Three duels. One rain-soaked rooftop. Every fight at eye level.</p>
+<p>Open <strong>PLAY.cmd</strong> in this folder. Press <kbd>Enter</kbd> for the campaign or <kbd>F3</kbd> to practice the parry. Use <strong>PLAY-FG.cmd</strong> to try frame generation.</p>
+<a class="accent" href="media/KineticShard-Gameplay.mp4">Open playthrough <span>↗</span></a>
+</div>
+<figure>
+<video id="film" controls playsinline preload="metadata" poster="media/ronin.png" aria-label="Scripted first-person victory against all three opponents. Sound effects only.">
+<source src="media/KineticShard-Gameplay.mp4" type="video/mp4">
+</video>
+<figcaption><span>Game capture&nbsp; / &nbsp;1080p60</span><span>Scripted&nbsp; · &nbsp;00:26</span></figcaption>
+<div class="chapters" aria-label="Jump to a duel">
+<button data-time="1.5"><b>01</b> Ronin</button><button data-time="6.9"><b>02</b> Mantis</button><button data-time="13.04"><b>03</b> Juggernaut</button>
+</div>
+</figure>
+</section>
+<section id="controls">
+<div class="section-title"><p class="index">02 / Combat</p><h2>Read the ring</h2></div>
+<div class="split">
+<div>
+<p class="lead">Start with <kbd>3</kbd> for east. Tap right mouse when the ring closes on the red segment. Counter with left mouse.</p>
+<p>The F3 drill tells you how many milliseconds you were early or late. Tap <kbd>T</kbd> to match the angle automatically while you learn the timing. In a duel, change sectors to beat the Ronin’s mirror, parry the Mantis dive and dash with the Juggernaut’s arrow to unlock the last plate.</p>
+<p>Both the simulation and the Windows input handler replayed 24,500 samples. Five parries, two dodges and three armor breaks led to victory.</p>
+<a href="docs/verification.txt">Replay check ↗</a> <a href="https://github.com/rosereaver92/kinetic-shard">Source on GitHub ↗</a>
+</div>
+<dl>
+<div><dt>W A S D</dt><dd>Move</dd></div>
+<div><dt>Mouse / wheel / 1–8</dt><dd>Choose a sector</dd></div>
+<div><dt>Left / right mouse</dt><dd>Cut / parry or hold to heat</dd></div>
+<div><dt>Space + move</dt><dd>Dash · 150 ms immunity</dd></div>
+<div><dt>Hold Q</dt><dd>Release after 550 ms</dd></div>
+<div><dt>Tab / F</dt><dd>Target lock / turn 180°</dd></div>
+<div><dt>F1 / F2</dt><dd>Manual / live metrics</dd></div>
+<div><dt>R / Esc</dt><dd>Retry / pause</dd></div>
+</dl>
+</div>
+</section>
+<section id="graphics">
+<div class="section-title"><p class="index">03 / Rendering</p><h2>Trace the reflections</h2></div>
+<div class="render">
+<figure>
+<div class="wipe">
+<img src="media/probes.png" loading="lazy" alt="Same camera position using environment lighting only">
+<div id="mask"><img src="media/ronin.png" alt="Hardware ray tracing reflects signs and silhouettes on the wet rooftop"></div>
+<div id="divider"></div>
+<span class="active">DXR on</span><span class="probe">Probes</span>
+<input id="reveal" type="range" min="0" max="100" value="60" aria-label="Percentage of ray-traced view revealed">
+</div>
+<figcaption><span>Drag or use arrow keys</span><span>Matched 1080p frames</span></figcaption>
+</figure>
+<div>
+<p class="lead">Look at the neon on the wet tiles to the left of the Ronin.</p>
+<p>Each image uses the same scene, sword pose, time and input sequence. The ray-traced frame adds two-bounce glossy reflections, indirect lighting and area shadows.</p>
+<p>The RX 9070 XT reported <strong>DXR Tier 1.1</strong> and <strong>SM 6.8</strong>. It selected <strong>FSR Upscaling 4.1.2</strong> and <strong>Frame Generation 4.0.2</strong>. F2 shows the versions available on your machine.</p>
+<a href="docs/verification.txt">Adapter and HUD checks ↗</a>
+</div>
+</div>
+</section>
+<section id="timing">
+<div class="section-title"><p class="index">04 / Telemetry</p><h2>Inspect the frame times</h2></div>
+<div class="selector"><label for="run">Capture</label><select id="run"></select><a id="raw" href="docs/captures/preview-base.csv">Raw CSV ↗</a></div>
+<div class="meters" id="metrics" aria-live="polite"></div>
+<div class="plot">
+<canvas id="graph" role="img" aria-label="GPU timestamp span in milliseconds over base frames. Orange spikes exceed 8.33 milliseconds."></canvas>
+<input id="scrub" type="range" min="0" value="0" aria-label="Inspect individual base frame">
+</div>
+<output id="detail" for="scrub"></output>
+<p id="caption"></p>
+<p>Frame generation is optional. These two tests ran offscreen with 4K buffers. The GPU timings exclude presentation. Sustained full-screen 120 FPS remains unverified. Physical button-to-light latency needs a sensor.</p>
+<a href="https://github.com/rosereaver92/kinetic-shard/blob/v0.1.0/docs/VERIFICATION.md">Measurement report ↗</a><a href="https://github.com/rosereaver92/kinetic-shard/blob/v0.1.0/docs/PRODUCTION.md">Production plan ↗</a>
+</section>
+</main>
+<footer class="wrap"><span>Kinetic Shard&nbsp; / &nbsp;Night Shift</span><a href="#duels">Back to top ↑</a></footer>
+</body>
+</html>
